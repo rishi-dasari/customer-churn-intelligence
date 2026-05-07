@@ -6,7 +6,8 @@ snapshots, trains an ensemble of seven models with a stacking meta-learner,
 and produces per-subscription churn probabilities with SHAP-based explanations.
 
 ---
-
+**Live demo:** [churn-intelligence.app](https://customer-churn-intel.streamlit.app/)
+---
 ## What it does
 
 - **Auto-detects schema** via an alias dictionary; falls back to a mapping UI
