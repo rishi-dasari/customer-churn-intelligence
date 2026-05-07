@@ -71,27 +71,27 @@ Push to GitHub → connect the repo on
 ## Project layout
 
 ​```
-app.py                  Streamlit entrypoint
+​app.py                      Streamlit entrypoint
 src/
-├── synthetic.py        Synthetic data generator with latent churn signal
-├── features.py         Schema profile, attribution, eligibility, features, labels
-├── training_data.py    Monthly-snapshot training matrix builder
-├── models.py           Model zoo, GroupKFold training, temporal split
-├── ensemble.py         Stacking meta-learner
-└── app/
-    ├── aliases.py      Alias dictionary + auto-resolver
-    ├── upload.py       3-file upload + mapping UI
-    ├── train_page.py   Train page
-    ├── predict_page.py Predict page
-    └── explainability.py SHAP per-customer explanations
++-- synthetic.py            Synthetic data generator with latent churn signal
++-- features.py             Schema profile, attribution, eligibility, features, labels
++-- training_data.py        Monthly-snapshot training matrix builder
++-- models.py               Model zoo, GroupKFold training, temporal split
++-- ensemble.py             Stacking meta-learner
++-- app/
+    +-- aliases.py          Alias dictionary + auto-resolver
+    +-- upload.py           3-file upload + mapping UI
+    +-- train_page.py       Train page
+    +-- predict_page.py     Predict page
+    +-- explainability.py   SHAP per-customer explanations
 docs/
-├── schema.md
-├── ARCHITECTURE.md
-└── SCALING.md
++-- schema.md
++-- ARCHITECTURE.md
++-- SCALING.md
 notebooks/
-└── exploration.ipynb
++-- exploration.ipynb
 scripts/
-└── generate_synthetic_data.py
++-- generate_synthetic_data.py
 ​```
 
 ---
